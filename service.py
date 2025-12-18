@@ -6,4 +6,5 @@ tickets = [
 
 def get_all_tickets():
     return tickets
-
+def get_ticket_by_nature(nature):
+    return [t for t in tickets if t['nature'] == nature]
